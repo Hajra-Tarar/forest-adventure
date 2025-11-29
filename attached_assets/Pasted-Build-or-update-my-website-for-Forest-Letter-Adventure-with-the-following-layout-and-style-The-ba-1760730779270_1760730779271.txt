@@ -1,0 +1,79 @@
+Build or update my website for “Forest Letter Adventure” with the following layout and style:
+The background should be a storybook watercolor forest that fills the entire screen.
+Each animal image (bunny, owl, fox, frog, bear, lion) should be a transparent PNG showing only the animal (no scenery).
+The animals should appear centered and softly blended into the background like a watercolor storybook.
+The design must look good on both desktop and tablet.
+Use this structure and styling exactly:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forest Letter Adventure</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-image: url('assets/forest_morning.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      transition: background-image 1s ease-in-out;
+    }
+
+    .animal {
+      width: 300px;
+      height: auto;
+      pointer-events: none;
+      position: relative;
+      bottom: 50px;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.25)) blur(0.3px);
+      opacity: 0.95;
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+
+    .animal:hover {
+      transform: scale(1.05);
+      opacity: 1;
+    }
+
+    @media (max-width: 768px) {
+      .animal {
+        width: 200px;
+        bottom: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <img src="assets/bunny.png" alt="Benny the Bunny" class="animal" id="animal">
+
+  <script>
+    // Example of changing background as story progresses
+    const backgrounds = [
+      'assets/forest_morning.png',
+      'assets/forest_afternoon.png',
+      'assets/forest_evening.png'
+    ];
+
+    let index = 0;
+    setInterval(() => {
+      index = (index + 1) % backgrounds.length;
+      document.body.style.backgroundImage = `url(${backgrounds[index]})`;
+    }, 8000); // changes every 8 seconds
+  </script>
+</body>
+</html>
+🎨 Additional instructions:
+Ensure each animal image (bunny.png, owl.png, fox.png, frog.png, bear.png, lion.png) has a transparent background.
+Place them in an /assets folder.
+Make the background fade smoothly between different forest scenes.
+Keep the colors soft and pastel — watercolor storybook tone.

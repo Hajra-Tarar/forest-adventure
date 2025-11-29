@@ -1,0 +1,37 @@
+Create a responsive children’s storybook web app called “Forest Letter Adventure”.
+
+Use the story text below for each scene (Scene 1–7).  
+For narration, use Play.ht’s voice **“Emma (child story)”** — a warm, friendly storytelling tone suitable for ages 3–6.
+
+🎧 Requirements:
+1. Generate and embed narration audio for each scene using Play.ht API with “Emma (child story)”. Only shift between the scenes once the audio ends 
+2. Each scene should have a matching full-screen forest-themed background image.
+3. The animal image (e.g., bunny, owl, fox) should show only the animal — remove or mask any background behind them.
+4. Blend the animal smoothly into the scene background.
+5. Make the app fully responsive — scale correctly on phones, tablets, and desktops.
+6. Narration should **auto-play** when each scene loads and **change the text on screen** to match what’s being narrated.
+7. Add a simple "Next" button to move between scenes, syncing narration and text transitions smoothly.
+8. Include soft background forest sounds (birds, leaves) playing quietly under the narration for immersion.
+
+📘 Story Text (use each paragraph for its own scene):
+
+Scene 1 – Benny’s Beginning  
+The sun peeked through the tall green trees. Benny the Bunny hopped along the forest path. She was on her way home — but she loved to help her forest friends too! Suddenly, she heard a soft sound coming from above…
+
+Scene 2 – The Owl’s Missing Letter  
+“Hoo-hoo!” called the wise old Owl. “Oh dear! My name is missing a letter — can you help me find it?” Benny looked up and smiled. “Let’s spell it together — O, W, and what comes next?” When children place the right letter, the owl flaps her wings happily!
+
+Scene 3 – The Fox in the Clearing  
+Benny hopped deeper into the forest. A little red Fox sat by the flowers looking puzzled. “My name feels shorter than it should!” said the Fox. “Let’s see… F, O, and what comes next?” When the missing letter is placed, the Fox wags his tail in joy!
+
+Scene 4 – The Frog by the Pond  
+Near the pond, Benny saw a happy green Frog sitting on a lily pad. “Ribbit! My name’s missing a letter too!” he croaked. “Can you help me hop to the right one?” As children choose the correct letter, the Frog jumps with a splash!
+
+Scene 5 – The Gentle Bear  
+The forest grew quiet as Benny reached a shady riverbank. A big, gentle Bear stood there, frowning softly. “Hmm… I can’t finish my name!” said Bear. “Let’s spell it together — B, E, and what’s next?” When the word is complete, Bear smiles and hums a happy tune.
+
+Scene 6 – The Lion by the Meadow  
+Past the trees, Benny found a Lion resting in the sun. “Roar!” said Lion. “Even I can’t roar without my full name!” “Let’s finish it — L, I, and what comes next?” When children place the last letter, the Lion purrs proudly and the forest cheers.
+
+Scene 7 – Benny’s Burrow  
+At last, Benny reached her cozy burrow. One by one, all her animal friends came to visit. They sang and laughed under the moonlight — every name complete and every friend happy! Benny smiled and whispered, “Helping makes the forest glow.”

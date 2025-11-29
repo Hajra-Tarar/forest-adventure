@@ -1,0 +1,74 @@
+Update the “Forest Letter Adventure” storybook web app to include interactive learning feedback for children (ages 3–6).
+
+🧩 Core Goal:
+Children learn letters by helping Benny the Bunny spell each forest friend’s name.
+
+🎧 Voice & Style:
+Use Play.ht’s “Emma (child story)” voice for narration — warm, expressive, and slow-paced for early learners.
+
+🎨 Visuals & UX:
+- Full-screen watercolor forest backgrounds.
+- Animal images with transparent backgrounds blended naturally into the scene.
+- Soft transitions (fade, slide) between scenes.
+- App must be fully responsive on phones and tablets.
+
+---
+
+✨ **NEW INTERACTIVE FEATURES**
+
+1. **Letter Selection Game (for each animal scene)**  
+   - Show 3 letter options: one correct, two distractors.  
+   - When the child taps a letter:
+     - ✅ **If correct:**  
+       - Show a cheerful on-screen message like:  
+         - “Great job!”  
+         - “You did it!”  
+         - “That’s right — you helped the Fox!”  
+       - Play the corresponding **animal sound**:  
+         - Owl: gentle hoot 🦉  
+         - Fox: playful bark 🦊  
+         - Frog: ribbit 🐸  
+         - Bear: soft growl 🐻  
+         - Lion: soft roar 🦁  
+       - Add a small celebratory animation (confetti, sparkle, hop, or wagging tail).  
+       - Keep the same scene for 2 seconds, then fade into the next scene automatically.  
+
+     - ❌ **If incorrect:**  
+       - Display an encouraging message for children such as:  
+         - “Hmm, try again!”  
+         - “That’s a good try — let’s look closer!”  
+         - “Almost there, let’s give it another go!”  
+       - Play a soft “oops” or “gentle chime” sound — not harsh or negative.  
+       - Keep the same scene active; allow another try until the correct letter is picked.  
+
+---
+
+📘 **Scenes (use same story text):**
+Scene 1 – Benny’s Beginning  
+Scene 2 – The Owl’s Missing Letter  
+Scene 3 – The Fox in the Clearing  
+Scene 4 – The Frog by the Pond  
+Scene 5 – The Gentle Bear  
+Scene 6 – The Lion by the Meadow  
+Scene 7 – Benny’s Burrow (no letter game, final celebration scene)
+
+---
+
+🔊 **Audio Integration:**
+- Narration: Play.ht “Emma (child story)” voice for each scene.  
+- Background: soft looping forest ambience (birds, wind, leaves).  
+- Animal reactions: play short mp3s of animal sounds when children get it right.  
+- Wrong-answer sound: soft bell or “try again” tone.  
+- Audio should auto-play when a new scene loads and sync with text.  
+
+---
+
+💡 **Transitions:**
+- Use fade-ins and soft sound transitions (no harsh cuts).  
+- Keep navigation intuitive: “Next” button appears only after each scene’s learning activity is complete.  
+- Maintain gentle pacing suitable for preschoolers.
+
+---
+
+🎯 **Goal:**
+The experience should feel like an educational, story-driven adventure — gentle, rewarding, and interactive, helping kids associate correct answers with joy and curiosity instead of pressure.

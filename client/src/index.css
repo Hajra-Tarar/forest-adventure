@@ -1,0 +1,469 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  :root {
+    /* Dynamic scaling based on viewport width */
+    /* Scales from 0.5 at 320px to 1 at 1024px and beyond */
+    --scale-factor: clamp(0.6, 0.4 + (100vw - 320px) / 700, 1.2);
+    
+    /* Responsive font sizes using viewport units */
+    --text-xs: clamp(0.625rem, 0.5rem + 0.5vw, 0.75rem);
+    --text-sm: clamp(0.75rem, 0.625rem + 0.5vw, 0.875rem);
+    --text-base: clamp(0.875rem, 0.75rem + 0.5vw, 1rem);
+    --text-lg: clamp(1rem, 0.875rem + 0.5vw, 1.125rem);
+    --text-xl: clamp(1.125rem, 1rem + 0.75vw, 1.25rem);
+    --text-2xl: clamp(1.25rem, 1.125rem + 1vw, 1.5rem);
+    --text-3xl: clamp(1.5rem, 1.25rem + 1.25vw, 1.875rem);
+    --text-4xl: clamp(1.875rem, 1.5rem + 1.5vw, 2.25rem);
+    --text-5xl: clamp(2.25rem, 1.875rem + 2vw, 3rem);
+    --text-6xl: clamp(3rem, 2.25rem + 2.5vw, 3.75rem);
+    
+    /* Responsive spacing */
+    --spacing-xs: clamp(0.25rem, 0.2rem + 0.25vw, 0.5rem);
+    --spacing-sm: clamp(0.5rem, 0.4rem + 0.5vw, 1rem);
+    --spacing-md: clamp(1rem, 0.75rem + 0.75vw, 1.5rem);
+    --spacing-lg: clamp(1.5rem, 1rem + 1vw, 2rem);
+    --spacing-xl: clamp(2rem, 1.5rem + 1.5vw, 3rem);
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+  }
+  
+  html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  inset: 0;
+}
+
+/* Custom animation delays */
+.animation-delay-100 {
+  animation-delay: 100ms;
+}
+
+.animation-delay-200 {
+  animation-delay: 200ms;
+}
+
+.animation-delay-300 {
+  animation-delay: 300ms;
+}
+
+.animation-delay-500 {
+  animation-delay: 500ms;
+}
+
+/* Drag and drop cursor styles */
+[draggable="true"] {
+  cursor: grab;
+}
+
+[draggable="true"]:active {
+  cursor: grabbing;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* Wing flap animation */
+@keyframes wingFlap {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-15deg);
+  }
+}
+
+@keyframes wingFlapReverse {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(15deg);
+  }
+}
+
+.animate-wing-flap {
+  animation: wingFlap 1.5s ease-in-out infinite;
+}
+
+.animate-wing-flap-reverse {
+  animation: wingFlapReverse 1.5s ease-in-out infinite;
+}
+
+/* Tail wag animation */
+@keyframes tailWag {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(10deg);
+  }
+  75% {
+    transform: rotate(-10deg);
+  }
+}
+
+.animate-tail-wag {
+  animation: tailWag 0.8s ease-in-out infinite;
+}
+
+/* Tail sway animation for squirrel */
+@keyframes tailSway {
+  0%, 100% {
+    transform: translateX(-50%) rotate(-5deg);
+  }
+  50% {
+    transform: translateX(-50%) rotate(5deg);
+  }
+}
+
+.animate-tail-sway {
+  animation: tailSway 2s ease-in-out infinite;
+}
+
+/* Ear wiggle animation */
+@keyframes earWiggle {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-5deg);
+  }
+  75% {
+    transform: rotate(5deg);
+  }
+}
+
+.animate-ear-wiggle {
+  animation: earWiggle 1.5s ease-in-out infinite;
+}
+
+/* Hopping animation for frog */
+@keyframes hop {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.animate-hop {
+  animation: hop 0.6s ease-in-out infinite;
+}
+
+/* Wave animation for bear's arms */
+@keyframes wave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-20deg);
+  }
+  75% {
+    transform: rotate(20deg);
+  }
+}
+
+.animate-wave {
+  animation: wave 1s ease-in-out infinite;
+}
+
+/* Cloud floating animation */
+@keyframes floatCloud {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(20px);
+  }
+}
+
+.animate-float-cloud {
+  animation: floatCloud 8s ease-in-out infinite;
+}
+
+/* Leaf sway animation */
+@keyframes leafSway {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+.animate-leaf-sway {
+  animation: leafSway 3s ease-in-out infinite;
+}
+
+/* Water ripple animation */
+@keyframes waterRipple {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+.animate-water-ripple {
+  animation: waterRipple 3s ease-out infinite;
+}
+
+/* Butterfly float animation */
+@keyframes butterflyFloat {
+  0%, 100% {
+    transform: translateY(0) translateX(0);
+  }
+  25% {
+    transform: translateY(-15px) translateX(10px);
+  }
+  75% {
+    transform: translateY(-10px) translateX(-10px);
+  }
+}
+
+.animate-butterfly {
+  animation: butterflyFloat 4s ease-in-out infinite;
+}
+
+/* Flower bloom animation */
+@keyframes flowerBloom {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.animate-flower-bloom {
+  animation: flowerBloom 2s ease-in-out infinite;
+}
+
+/* Gentle sway for grass */
+@keyframes grassSway {
+  0%, 100% {
+    transform: rotate(-1deg);
+  }
+  50% {
+    transform: rotate(1deg);
+  }
+}
+
+.animate-grass-sway {
+  animation: grassSway 2.5s ease-in-out infinite;
+}
+
+/* Sun ray rotation */
+@keyframes sunRayRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-sun-rays {
+  animation: sunRayRotate 20s linear infinite;
+}
+
+/* Storybook gentle animations */
+@keyframes gentleBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-gentle-bounce {
+  animation: gentleBounce 2s ease-in-out infinite;
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 3s ease-in-out infinite;
+}
+
+@keyframes gentleSway {
+  0%, 100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+.animate-gentle-sway {
+  animation: gentleSway 2.5s ease-in-out infinite;
+}
+
+@keyframes gentleHop {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  25% {
+    transform: translateY(-20px) scale(0.98);
+  }
+  50% {
+    transform: translateY(-5px) scale(1.02);
+  }
+}
+
+.animate-gentle-hop {
+  animation: gentleHop 1.8s ease-in-out infinite;
+}
+
+@keyframes gentleBreathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.01);
+  }
+}
+
+.animate-gentle-breathe {
+  animation: gentleBreathe 4s ease-in-out infinite;
+}
+
+@keyframes gentleTwitch {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  10% {
+    transform: rotate(2deg);
+  }
+  20% {
+    transform: rotate(-2deg);
+  }
+  30% {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-gentle-twitch {
+  animation: gentleTwitch 3s ease-in-out infinite;
+}
+
+@keyframes ripple {
+  0% {
+    transform: scale(1);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.animate-ripple {
+  animation: ripple 3s ease-out infinite;
+}
+
+@keyframes celebratePulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.animate-celebrate-pulse {
+  animation: celebratePulse 0.6s ease-in-out 3;
+}
+
+@keyframes pageTurn {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  50% {
+    opacity: 0.8;
+    transform: translateX(20px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+}
+
+.animate-page-turn {
+  animation: pageTurn 0.8s ease-in-out forwards;
+}
+
+/* Feedback bubble float animation */
+@keyframes bubbleFloat {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.8);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -10px) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translate(-50%, -40px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -60px) scale(0.9);
+  }
+}
+
+.animate-bubble-float {
+  animation: bubbleFloat 2s ease-out forwards;
+}
